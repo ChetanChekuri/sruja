@@ -150,5 +150,5 @@ Security updates will be:
 ## References
 
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
-- [Node.js Security Best Practices](https://nodejs.org/en/docs/guides/security/)
+- [Node.js Security Best Practices](https://nodejs.org/en/learn/getting-started/security-best-practices/)
 - [Rust Security Best Practices](https://rust-lang.github.io/rust-clippy/)
